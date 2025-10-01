@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1746883597 source:c:\users\yayak\documents\programmation c\gestioncontact\main.c
+	<stdio.h>
+	<stdlib.h>
+	"contact.h"
+
+1746904406 source:c:\users\yayak\documents\programmation c\gestioncontact\contact.c
+	"contact.h"
+
+1746883535 c:\users\yayak\documents\programmation c\gestioncontact\contact.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
